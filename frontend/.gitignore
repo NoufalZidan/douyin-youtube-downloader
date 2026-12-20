@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build & cache outputs
+frontend/.next/
+frontend/out/
+backend/dist/
+backend/.venv/
+.venv/
+
+# Playwright session & profile data
+backend/.playwright-profile/
+.playwright-profile/
+
+# Secrets, cookies & local media
+.env
+.env.*
+!.env.example
+cookies.txt
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.mp3
+*.wav
+*.m4a
+
+# Logs & OS / editor junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.next/
